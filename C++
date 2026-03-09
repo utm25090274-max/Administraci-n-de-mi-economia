@@ -1,0 +1,32 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    
+    float dineroTotal;
+    float pagos, alimentos, servicios;
+    float gastoTotal, dineroRestante;
+
+    cout << "=== Administrador de Dinero ===" << endl;
+
+    cout << "Ingresa tu dinero total: ";
+    cin >> dineroTotal;
+
+    cout << "Ingresa el dinero para pagos: ";
+    cin >> pagos;
+
+    cout << "Ingresa el dinero para alimentos: ";
+    cin >> alimentos;
+
+    cout << "Ingresa el dinero para servicios: ";
+    cin >> servicios;
+
+    gastoTotal = pagos + alimentos + servicios;
+    dineroRestante = dineroTotal - gastoTotal;
+
+    cout << "\n---- Resumen ----" << endl;
+    cout << "Gasto total: $" << gastoTotal << endl;
+    cout << "Dinero restante: $" << dineroRestante << endl;
+
+    return 0;
+}
